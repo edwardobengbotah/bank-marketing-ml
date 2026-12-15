@@ -1,0 +1,12 @@
+.venv
+.git
+.github
+__pycache__
+.pytest_cache
+.ipynb_checkpoints
+data
+notebooks
+reports
+tests
+*.pyc
+.DS_Store
